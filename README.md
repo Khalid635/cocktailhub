@@ -2,12 +2,15 @@
 
 A cocktail e-commerce front-end — browse the menu, read about the bar, and place an order. Plain HTML, CSS and JavaScript: no framework, no build step, no backend.
 
+Live demo: https://precious-stardust-8f606c.netlify.app/
+
 ## Features
 
 - Hero section — "Craft Cocktails Delivered Fresh"
 - Menu of cocktails with photos (images from [TheCocktailDB](https://www.thecocktaildb.com))
 - About section — "Crafted with Passion"
-- Order form with an order-confirmation screen (front-end demo — orders are not sent anywhere)
+- Cart (max 7 items) with search, category filter and pagination
+- Checkout form with an order-confirmation receipt (front-end demo — orders are not sent anywhere)
 - Responsive design, Google Fonts (Poppins + Playfair Display)
 
 ## Tech stack
